@@ -1,8 +1,8 @@
 # ihcux-copa-2026
-# Integrantes
+## Identificação
 
-* Bernardo Rocha Fernando
-*4261215392
+**Nome completo:** Bernardo Rocha Fernando  
+**Curso:** Ciências da Computação
 
 ---
 
